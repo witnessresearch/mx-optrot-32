@@ -1,0 +1,54 @@
+[
+  {
+    "tensor": "model.layers.0.self_attn.q_proj.weight",
+    "shape": [
+      3584,
+      3584
+    ],
+    "rows_eval": 512,
+    "nmse_rtn_ocp": 0.042601,
+    "nmse_rtn_ceil": 0.048479,
+    "nmse_opt_clip": 0.039886,
+    "nmse_fwht32_opt": 0.022262,
+    "nmse_fwht32_ue4m3": 0.019811
+  },
+  {
+    "tensor": "model.layers.0.self_attn.o_proj.weight",
+    "shape": [
+      3584,
+      3584
+    ],
+    "rows_eval": 512,
+    "nmse_rtn_ocp": 0.04164,
+    "nmse_rtn_ceil": 0.047734,
+    "nmse_opt_clip": 0.03944,
+    "nmse_fwht32_opt": 0.024427,
+    "nmse_fwht32_ue4m3": 0.021515
+  },
+  {
+    "tensor": "model.layers.0.mlp.gate_proj.weight",
+    "shape": [
+      18944,
+      3584
+    ],
+    "rows_eval": 512,
+    "nmse_rtn_ocp": 0.053264,
+    "nmse_rtn_ceil": 0.033381,
+    "nmse_opt_clip": 0.035397,
+    "nmse_fwht32_opt": 0.017268,
+    "nmse_fwht32_ue4m3": 0.008578
+  },
+  {
+    "tensor": "model.layers.0.mlp.down_proj.weight",
+    "shape": [
+      3584,
+      18944
+    ],
+    "rows_eval": 512,
+    "nmse_rtn_ocp": 0.042471,
+    "nmse_rtn_ceil": 0.04903,
+    "nmse_opt_clip": 0.040219,
+    "nmse_fwht32_opt": 0.024738,
+    "nmse_fwht32_ue4m3": 0.021597
+  }
+]

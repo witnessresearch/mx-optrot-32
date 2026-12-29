@@ -1,0 +1,44 @@
+[
+  {
+    "method": "FP16_BF16_Ref",
+    "arc_acc": 62.5,
+    "hellaswag_acc": 12.5,
+    "gsm8k_acc": 66.7,
+    "sec": 444.2
+  },
+  {
+    "method": "W4A4_RTN_OCP_Std",
+    "arc_acc": 25.0,
+    "hellaswag_acc": 12.5,
+    "gsm8k_acc": 83.3,
+    "sec": 510.6
+  },
+  {
+    "method": "W4A4_QuaRot_Global_RTN",
+    "arc_acc": 50.0,
+    "hellaswag_acc": 25.0,
+    "gsm8k_acc": 83.3,
+    "sec": 550.9
+  },
+  {
+    "method": "W4A4_SQ_FWHT32_OptClip",
+    "arc_acc": 50.0,
+    "hellaswag_acc": 12.5,
+    "gsm8k_acc": 66.7,
+    "sec": 11.0
+  },
+  {
+    "method": "W4A4_SmoothQuant_RTN",
+    "arc_acc": 62.5,
+    "hellaswag_acc": 12.5,
+    "gsm8k_acc": 66.7,
+    "sec": 10.5
+  },
+  {
+    "method": "W4A4_FWHT32_OptClip",
+    "arc_acc": 62.5,
+    "hellaswag_acc": 12.5,
+    "gsm8k_acc": 83.3,
+    "sec": 9.7
+  }
+]
